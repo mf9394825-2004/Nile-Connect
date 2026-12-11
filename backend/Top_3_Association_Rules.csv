@@ -1,0 +1,4 @@
+antecedents,consequents,support,confidence,lift
+frozenset({'Intl_Calling'}),frozenset({'Roaming_Pack'}),0.07844444444444444,0.9216710182767623,8.957925663597042
+"frozenset({'Intl_Calling', 'Roaming_Pack'})",frozenset({'Mobile_Data_Pack'}),0.04044444444444444,0.5155807365439093,0.9923495784634697
+frozenset({'Antivirus'}),frozenset({'Device_Installment'}),0.09333333333333334,0.6656101426307449,5.96662478453855
