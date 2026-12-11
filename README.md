@@ -143,8 +143,6 @@ The platform consists of three main components:
 
 ## Application Screenshots
 
-## Application Screenshots
-
 ### Overview
 ![Overview](screenshots/overview.png)
 
