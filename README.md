@@ -143,26 +143,28 @@ The platform consists of three main components:
 
 ## Application Screenshots
 
+## Application Screenshots
+
 ### Overview
-![Overview](ML_Capstone/screenshots/overview.png)
+![Overview](screenshots/overview.png)
 
 ### Customers Management
-![Customers Management](ML_Capstone/screenshots/customers.png)
+![Customers Management](screenshots/customers.png)
 
 ### Billing Prediction
-![Billing Prediction](ML_Capstone/screenshots/billing-prediction.png)
+![Billing Prediction](screenshots/billing-prediction.png)
 
 ### Churn Prediction
-![Churn Prediction](ML_Capstone/screenshots/churn-prediction.png)
+![Churn Prediction](screenshots/churn-prediction.png)
 
 ### Customer Segmentation
-![Customer Segmentation](ML_Capstone/screenshots/customer-segmentation.png)
+![Customer Segmentation](screenshots/customer-segmentation.png)
 
 ### Smart Bundles
-![Smart Bundles](ML_Capstone/screenshots/smart-bundles.png)
+![Smart Bundles](screenshots/smart-bundles.png)
 
 ### Model Performance
-![Model Performance](ML_Capstone/screenshots/model-performance.png)
+![Model Performance](screenshots/model-performance.png)
 
 ## Project Structure
 
